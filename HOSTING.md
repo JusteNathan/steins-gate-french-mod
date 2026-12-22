@@ -1,7 +1,7 @@
 # Héberger le mod et publier le guide Steam
 
 Fichier prêt à envoyer : `dist/SG-Traduction-Francaise.zip` (environ 26 Mo).
-Il contient le dossier `SG-Traduction-Francaise/` avec le mod, les scripts, le README, le guide et les crédits.
+Il contient le dossier `SG-Traduction-Francaise/` avec le mod, les scripts, le README et les crédits.
 
 Le mod est la reprise du patch [AlpaGit/sg-fr-patch](https://github.com/AlpaGit/sg-fr-patch) v1.0.1 (contenu CC BY-NC-SA 4.0) avec notre installateur. En cas de rediffusion : crédite le projet d'origine et garde la même licence.
 
@@ -11,14 +11,14 @@ Gratuit, lien stable, pas de compte vendeur, téléchargement direct.
 
 1. Crée un dépôt public sur github.com, nom par exemple `steins-gate-french`.
 2. Décompresse ce dossier de travail dans le dépôt, ou envoie seulement :
-   `mod/`, `Traduction-Francaise.sh`, `Traduction-Francaise.bat`, `Traduction-Francaise.ps1`, `README.txt`, `GUIDE-STEAM.md`, `CREDITS.md`.
+   `mod/`, `Traduction-Francaise.sh`, `Traduction-Francaise.bat`, `Traduction-Francaise.ps1`, `README.txt`, `CREDITS.md`.
    Le plus gros fichier fait 128 Mo (`mod/system.mpk`) : au-dessus de la limite GitHub de 100 Mo par fichier. Utilise **Git LFS** pour `mod/system.mpk`, ou ne versionne pas `mod/` et joins seulement le zip à la release.
 3. Dans le dépôt : onglet **Releases** → **Create a new release**.
 4. Tag : `v1.0`. Titre : `Traduction française 1.0`.
 5. Joins `dist/SG-Traduction-Francaise.zip` dans **Attach binaries**.
 6. Publie. Le lien de téléchargement est l'URL du fichier `.zip` de la release.
 
-Le fichier `dist/SG-Traduction-Francaise.zip.sha256` donne l'empreinte SHA-256 du zip, à coller dans la release.
+GitHub affiche l'empreinte SHA-256 du zip à côté du fichier dans la release.
 
 ## Option 2 — itch.io
 
@@ -40,13 +40,13 @@ Gratuit, sans limite de taille, lien très stable.
 
 1. Page de STEINS;GATE dans Steam → onglet **Guides** → **Créer un guide**.
 2. Titre : `Traduction française (FR) — installation facile`.
-3. Colle le contenu de `GUIDE-STEAM.md` dans l'éditeur.
+3. Colle le texte du guide dans l'éditeur.
 4. Remplace `[LIEN DU MOD — à coller ici]` par le lien de téléchargement.
 5. Ajoute une image d'en-tête (une capture du jeu en français).
 6. Langue du guide : **Français**.
 7. Publie.
 
-Note : l'éditeur Steam accepte le BBCode. Les titres `##` et le `**gras**` du fichier restent lisibles en texte brut ; pour un rendu propre dans Steam, remplace les titres par `[h2]...[/h2]` et le gras par `[b]...[/b]`.
+Note : l'éditeur Steam accepte le BBCode. Les titres `##` et le `**gras**` du guide restent lisibles en texte brut ; pour un rendu propre dans Steam, remplace les titres par `[h2]...[/h2]` et le gras par `[b]...[/b]`.
 
 ## Après une mise à jour du jeu
 
